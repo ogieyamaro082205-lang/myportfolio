@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    padding: 30px;
+}
+
+/* MAIN CONTAINER */
+.resume {
+    display: flex;
+    max-width: 1000px;
+    margin: auto;
+    background: #ffffff;
+    box-shadow: 0 0 15px rgba(0,0,0,0.15);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 30%;
+    background: #e6e6e6;
+    padding: 25px;
+}
+
+.photo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.photo img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.sidebar h3 {
+    margin-top: 25px;
+    font-size: 16px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+}
+
+.sidebar h4 {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.sidebar p,
+.sidebar li {
+    font-size: 14px;
+    margin: 6px 0;
+}
+
+.sidebar ul {
+    padding-left: 18px;
+}
+
+/* CONTENT */
+.content {
+    width: 70%;
+    padding: 30px;
+}
+
+/* HEADER */
+.header {
+    background: #f2b183;
+    padding: 25px;
+    margin: -30px -30px 30px -30px;
+}
+
+.header h1 {
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.header h2 {
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+/* SECTIONS */
+.content h3 {
+    margin-top: 30px;
+    border-bottom: 2px solid #000;
+    padding-bottom: 5px;
+    font-size: 18px;
+}
+
+.content p {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* JOBS */
+.job {
+    margin-top: 15px;
+}
+
+.job h4 {
+    font-size: 16px;
+}
+
+.job p {
+    margin-top: 5px;
+}
+
+/* BACK BUTTON */
+.back-btn {
+    max-width: 1000px;
+    margin: 0 auto 15px auto;
+}
+
+.back-btn a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: bold;
+}
+
+.back-btn a:hover {
+    text-decoration: underline;
+}
